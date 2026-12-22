@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱丫爱丫影视官网_爱丫爱丫影视热播推荐_在线影视播放</title>
+<meta name="description" content="爱丫爱丫影视官网提供高清电影、热播剧集与综艺纪录片的在线播放与推荐，片单更新及时，播放流畅，移动端与桌面端都能畅享影视内容。">
+<meta name="keywords" content="爱丫爱丫影视,爱丫爱丫影视官网,在线影视,热播剧集,高清电影">
+<meta name="theme-color" content="#12213f">
+<link rel="canonical" href="https://www.aiyaaiya-tv.com/">
+<style>
+:root{
+  --brand:#e03a5f;
+  --brand-dark:#b32446;
+  --brand-soft:#fdeef1;
+  --accent:#2c6fd1;
+  --ink:#152036;
+  --ink-2:#3c4a63;
+  --muted:#6a7689;
+  --line:#e2e7f0;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,32,54,.09);
+  --shadow-sm:0 4px 14px rgba(21,32,54,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:8px;top:8px;border-radius:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--ink);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#ff7a90);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+}
+.logo span{color:var(--brand)}
+.search-box{position:relative;margin-left:auto;flex:1 1 220px;max-width:330px}
+.search-box input{
+  width:100%;padding:.6rem 2.6rem .6rem .95rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa6b8}
+.search-box button{
+  position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  width:34px;height:34px;border:0;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);cursor:pointer;font-size:1rem;
+  transition:background .2s;
+}
+.search-box button:hover{background:#f9dbe3}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;width:100%}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:radial-gradient(120% 130% at 80% 0%,#22355e 0%,#0f1a30 60%,#0b1426 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;height:130%;
+  background:radial-gradient(circle at center,rgba(224,58,95,.42),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:#ffb3c3;border:1px solid rgba(255,179,195,.45);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#cbd6ea;max-width:52ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(224,58,95,.35)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.85rem;color:#9fb0cd}
+.hero-poster{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.14);transform:rotate(1.2deg);
+}
+.hero-poster img{aspect-ratio:3/4;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.16em}
+.sec-head h2{margin-top:.4rem}
+
+/* chips filter */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow-sm);border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{position:relative;overflow:hidden;background:#dfe5ef}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,26,48,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.35rem}
+.card-meta{font-size:.8rem;color:var(--muted);margin-bottom:.5rem}
+.card-body p{font-size:.9rem;margin-bottom:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.85rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .75rem;cursor:pointer;font-size:.82rem;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[data-liked="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.fav-btn[data-fav="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.card-foot .spacer{margin-left:auto;color:var(--muted);font-size:.78rem}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.list-check{list-style:none;padding:0;margin:1.2rem 0 0}
+.list-check li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* news list */
+.news-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow-sm);transition:border-color .2s,transform .2s;
+}
+.news-item:hover{border-color:#f0c3cf;transform:translateY(-3px)}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.news-item h3{font-size:1.05rem;margin:.4rem 0 .5rem}
+.news-item p{font-size:.92rem;margin:0}
+.news-actions{margin-top:.8rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  padding:.3rem .7rem;font-size:.8rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.copied{background:#e6f7ee;border-color:#7fd2a6;color:#1e7c50}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{flex:none;color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#ff7a90 55%,#ffb0a0);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 44px rgba(224,58,95,.3);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#fff6f8;margin:0;max-width:52ch}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.cta-band .btn-ghost{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.14)}
+
+/* footer */
+.site-footer{background:#0f1a30;color:#c3cfe4;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{color:#93a3bd;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#ffb3c3}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8b9ab5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,120%);
+  background:#16233d;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:120;
+  opacity:0;transition:transform .32s cubic-bezier(.2,.9,.3,1.3),opacity .32s;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(224,58,95,.42);z-index:70;
+  opacity:0;transform:translateY(14px);pointer-events:none;transition:all .28s;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+
+.no-result{
+  grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:14px;
+  padding:1.6rem;text-align:center;color:var(--muted);font-size:.95rem;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-poster{max-width:340px;transform:none}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .logo{flex:1 1 auto}
+  .search-box{order:3;flex:1 1 100%;max-width:none;margin-left:0}
+  .main-nav{order:4;flex:1 1 100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem}
+  .main-nav a{padding:.65rem .9rem;border-radius:10px}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳至主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="爱丫爱丫影视官网 首页">
+      <span class="logo-mark" aria-hidden="true">爱</span>
+      爱丫爱丫<span>影视</span>
+    </a>
+
+    <div class="search-box" role="search">
+      <label for="siteSearch" class="skip-link">搜索影视内容</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名、类型或看点…" autocomplete="off">
+      <button type="button" id="searchBtn" aria-label="执行搜索">🔍</button>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a class="nav-link" href="#top">首页</a></li>
+        <li><a class="nav-link" href="#picks">热播推荐</a></li>
+        <li><a class="nav-link" href="#series">剧集片单</a></li>
+        <li><a class="nav-link" href="#quality">播放体验</a></li>
+        <li><a class="nav-link" href="#news">影视资讯</a></li>
+        <li><a class="nav-link" href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-label="爱丫爱丫影视官网介绍">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">AIYA FILM &amp; SERIES</span>
+        <h1>爱丫爱丫影视官网：把好片留在客厅里</h1>
+        <p>爱丫爱丫影视官网是一个以高清电影、热播剧集、综艺与纪录片为主的在线影视平台。我们每日整理新上架片单，人工校对清晰度与音轨信息，让每一次打开页面都能更快找到想看的作品。无论是碎片时间的短剧，还是周末连刷的长剧，爱丫爱丫影视都尽量把播放体验做到稳定、流畅、少打扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看今日热播 →</a>
+          <a class="btn btn-ghost" href="#quality">了解播放体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,000+</strong><span>在线影片剧集</span></div>
+          <div><strong>每日更新</strong><span>新片速递与榜单</span></div>
+          <div><strong>多端适配</strong><span>手机 平板 电视</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80" width="800" height="1066" alt="爱丫爱丫影视官网首页推荐的热播电影海报墙，观众在影院氛围中观影" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">TODAY'S PICKS</span>
+        <h2 id="picks-title">今日热播推荐：爱丫爱丫影视编辑精选</h2>
+        <p>片单由爱丫爱丫影视内容团队按类型、热度与口碑综合排序，覆盖悬疑、都市、古装、动画与纪录片。点击卡片右下角的收藏按钮可以把想看的作品加入个人片单，点赞数会实时变化。</p>
+      </div>
+
+      <div class="chips" id="picksChips" role="group" aria-label="按类型筛选推荐">
+        <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" type="button" data-cat="都市" aria-pressed="false">都市</button>
+        <button class="chip" type="button" data-cat="古装" aria-pressed="false">古装</button>
+        <button class="chip" type="button" data-cat="纪录" aria-pressed="false">纪录片</button>
+      </div>
+      <p class="filter-note" id="picksNote" aria-live="polite"></p>
+
+      <div class="grid" id="picksGrid">
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="悬疑剧《雾港来信》的夜雨码头剧照，爱丫爱丫影视热播推荐" loading="lazy">
+            <span class="card-badge">悬疑 · 更新中</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p class="card-meta">2026 · 每集44分钟 · 高分口碑剧</p>
+            <p>一封二十年前的旧信牵出港口小镇的秘密，三条时间线交错推进，线索密度高，适合喜欢推理解谜的观众。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">128</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">9.1 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="都市情感剧《晚风有约》的黄昏街景剧照，爱丫爱丫影视片单" loading="lazy">
+            <span class="card-badge">都市 · 全24集</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风有约</h3>
+            <p class="card-meta">2026 · 都市情感 · 轻喜剧</p>
+            <p>两位合租邻居从互相嫌弃到并肩创业，把职场压力与生活琐事拍得松弛真实，适合下饭连看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">96</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">8.7 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="古装剧《长安行记》的古城建筑剧照，爱丫爱丫影视官网在线播放" loading="lazy">
+            <span class="card-badge">古装 · 热播</span>
+          </div>
+          <div class="card-body">
+            <h3>长安行记</h3>
+            <p class="card-meta">2026 · 古装悬案 · 群像</p>
+            <p>一支设于年节前的巡查小队，用六桩小案串起整座城的年味与人心，服化道考究，节奏明快。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">154</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">8.9 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="自然纪录片《山川四时》的晨雾山林画面，爱丫爱丫影视纪录片专区" loading="lazy">
+            <span class="card-badge">纪录 · 4K修复</span>
+          </div>
+          <div class="card-body">
+            <h3>山川四时</h3>
+            <p class="card-meta">2025 · 自然人文 · 12集</p>
+            <p>摄制组历时两年记录四季变化，用长镜头与同期声呈现山野生活，画面适合大屏观看。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">73</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">9.3 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="都市职场剧《格子窗外》的办公室夜景剧照，爱丫爱丫影视热播" loading="lazy">
+            <span class="card-badge">都市 · 完结</span>
+          </div>
+          <div class="card-body">
+            <h3>格子窗外</h3>
+            <p class="card-meta">2025 · 职场群像 · 20集</p>
+            <p>写字楼里六个普通人的升职与告别，对白扎实、细节贴地，被不少观众称为“年度职场参照系”。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">88</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">8.5 分</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=80" width="640" height="400" alt="悬疑电影《第七张胶片》的电影院放映剧照，爱丫爱丫影视官网资源" loading="lazy">
+            <span class="card-badge">悬疑 · 电影</span>
+          </div>
+          <div class="card-body">
+            <h3>第七张胶片</h3>
+            <p class="card-meta">2026 · 院线电影 · 116分钟</p>
+            <p>旧放映员发现一卷没有片名的胶片，倒带之间，一段被剪掉的城市记忆重新浮现。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-liked="false">♡ <span class="like-num">112</span></button>
+              <button class="fav-btn" type="button" data-fav="false">收藏</button>
+              <span class="spacer">8.8 分</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="series-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SERIES COLLECTION</span>
+        <h2 id="series-title">剧集片单：按更新节奏挑一部慢慢看</h2>
+        <p>爱丫爱丫影视把剧集拆成清晰的更新节奏和题材标签，方便安排追剧时间。下面四个片单分别面向通勤、周末连刷、亲子共看与深度观影，均可在站内检索直达。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">通勤片单 · 每集20分钟</time>
+          <h3>短时高能，一集刚好一站地</h3>
+          <p>《云上小站》《午夜电梯》《午后三分钟》三部短剧每集在18至22分钟之间，冲突集中、结尾有钩子，适合地铁通勤与午休补看，爱丫爱丫影视支持自动续播与记忆进度。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-02">周末连刷 · 一季12集</time>
+          <h3>两条主线交错的长剧连看方案</h3>
+          <p>《雾港来信》与《长安行记》都采用双线叙事，单季12集以内，周末两天正好刷完。片单页标注了关键集数与时间线提示，避免被剧透。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">亲子共看 · 全龄向</time>
+          <h3>动画与科普纪录片的看护式推荐</h3>
+          <p>《小行星邮差》《厨房里的化学》属于全龄向内容，语言干净、画面明亮。我们为家长提供了内容提示标签，方便快速判断是否适合孩子一起看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-30">深度观影 · 导演长片</time>
+          <h3>带解说与幕后特辑的影片专区</h3>
+          <p>《第七张胶片》《雪线以上》等作品配有幕后特辑与主创访谈短片，爱丫爱丫影视在详情页同步展示创作年表与获奖信息，方便观影后延伸阅读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <span class="tag" style="color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.16em">PLAYBACK QUALITY</span>
+          <h2 id="quality-title">播放体验：清晰度、音轨与倍速都在细节里</h2>
+          <p>在线影视的体验差异，往往不在片库数量，而在点开之后的前五秒。爱丫爱丫影视官网围绕起播速度、画质切换与字幕可读性做了持续优化：播放器支持自动匹配网络带宽，弱网时优先保证画面连续，恢复后再提升清晰度。字幕字号、背景透明度与音轨语言均可手动固定，避免每次重复设置。</p>
+          <ul class="list-check">
+            <li>清晰度记忆：同一设备自动沿用上次选择的画质档位。</li>
+            <li>双音轨标注：原声与配音分列显示，切换时给出网络提示。</li>
+            <li>记忆续播：跨设备登录后从上次中断位置继续，误差不超过十秒。</li>
+            <li>倍速自定义：除常用倍速外支持微调节奏，长镜头影片更友好。</li>
+            <li>夜间模式：降低高光溢出，深色界面在暗光环境下更护眼。</li>
+          </ul>
+          <div class="hero-actions" style="margin-top:1.6rem">
+            <button class="btn btn-primary" type="button" id="shareBtn">复制本页链接</button>
+            <a class="btn btn-ghost" style="background:#fff;color:var(--ink);border-color:var(--line)" href="#faq">查看常见问题</a>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="观众在客厅用大屏观看爱丫爱丫影视高清剧集，画面清晰流畅" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FILM NEWS</span>
+        <h2 id="news-title">影视资讯与片单动态</h2>
+        <p>爱丫爱丫影视每周整理与片库相关的资讯：新片上架、修复重映、片单主题与观众口碑变化。你可以把感兴趣的条目加入收藏，我们会保留你的选择状态直到关闭页面。</p>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-tag="新片上架">
+          <time datetime="2026-12-03">2026年12月3日 · 新片上架</time>
+          <h3>《雪线以上》4K修复版加入片库</h3>
+          <p>这部讲述高原邮路的长片完成了新一轮修复，暗部层次与雪地色彩得到明显改善，爱丫爱丫影视已同步更新清晰度标注与幕后特辑入口。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item" data-tag="榜单">
+          <time datetime="2026-12-02">2026年12月2日 · 榜单观察</time>
+          <h3>本周热度榜：悬疑题材占据前三</h3>
+          <p>《雾港来信》《第七张胶片》《长安行记》分列热度前三。与前一周相比，短剧的完播率提升了近一成，说明“单集短、信息密”的节奏正在被更多观众接受。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item" data-tag="修复重映">
+          <time datetime="2026-12-01">2026年12月1日 · 修复重映</time>
+          <h3>老电影修复专题：让颗粒感留下，让噪点离开</h3>
+          <p>修复不是把画面磨平。专题整理了三部老片中保留颗粒、抑制噪点的处理思路，并附上观看设备建议，帮助观众理解修复版与原版的差别。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item" data-tag="口碑">
+          <time datetime="2026-11-30">2026年11月30日 · 观众口碑</time>
+          <h3>《格子窗外》收官：职场剧为什么重新好看了</h3>
+          <p>剧集收官后，观众讨论集中在台词与人物动机上。与以往“爽感叙事”不同，本剧把成长写成一连串小选择，爱丫爱丫影视的评论区中出现了大量关于真实感的讨论。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item" data-tag="新片上架">
+          <time datetime="2026-11-29">2026年11月29日 · 新片上架</time>
+          <h3>动画短片合集《风的形状》上线</h3>
+          <p>合集收录八部独立动画短片，风格从手绘到三维均有覆盖，单部时长在六到十五分钟之间，适合睡前或碎片时间观看。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+        <article class="news-item" data-tag="榜单">
+          <time datetime="2026-11-28">2026年11月28日 · 榜单观察</time>
+          <h3>纪录片专区播放时长增长</h3>
+          <p>随着大屏端观看比例提升，纪录片成为家庭共享内容的主力。片单数据显示，自然与人文类纪录片在周末晚间的观看时长明显高于工作日晚间。</p>
+          <div class="news-actions">
+            <button class="mini-btn copy-btn" type="button">复制标题</button>
+            <button class="mini-btn fav-btn" type="button" data-fav="false">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split reverse">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="爱丫爱丫影视内容团队在片单编辑室讨论影视分类与推荐规则" loading="lazy">
+        </div>
+        <div class="split-text">
+          <span class="tag" style="color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.16em">ABOUT AIYA</span>
+          <h2 id="about-title">关于爱丫爱丫影视：片单先于流量</h2>
+          <p>我们相信一个在线影视站点真正的门槛在于编辑判断：哪些内容值得进入首页，哪些标签会误导观众，哪些描述需要重写。爱丫爱丫影视的内容团队由编辑、字幕校对与技术支持组成，每周对片库做一次回归检查，清理失效片源、修正错标类型、补充清晰度与音轨信息。</p>
+          <p>站内所有推荐位都标注了推荐理由与更新状态，榜单不按单一热度排序，而是综合完播率、收藏率与评论质量。我们更希望来爱丫爱丫影视的观众能找到“今天真的想看”的那一部，而不是在无限下滑中消耗耐心。</p>
+          <ul class="list-check">
+            <li>信息公开：片源状态、清晰度与更新集数在详情页集中展示。</li>
+            <li>标签克制：不使用夸张标题，避免误导性描述。</li>
+            <li>持续更新：每日固定时段补充新上架作品与修复片目。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">挑一部片子，今晚就看</h2>
+          <p>收藏本期片单，回到爱丫爱丫影视首页看看今天的热播推荐；如果只想随手一刷，也可以从短剧片单开始，二十分钟一集刚刚好。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" style="background:#fff;color:var(--brand-dark);box-shadow:none" href="#picks">进入热播榜</a>
+          <button class="btn btn-ghost" type="button" id="subscribeBtn">订阅片单更新</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于爱丫爱丫影视官网的使用方式、片源更新与账号状态，这里整理了观众问得最多的问题，点击即可展开。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爱丫爱丫影视官网的片单多久更新一次？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首页热播推荐与剧集片单每日固定时段更新，新上架作品会上线至对应类型标签；修复版与幕后特辑一般跟随正片同步更新。较大规模的主题片单通常在每周固定时间整理发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放不流畅时应该怎么调整？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先在播放器中切换清晰度档位，或开启自动适配网络；如果使用移动网络，可以关闭后台下载类应用。播放器会记住同一设备上次选择的档位，下次打开无需重设。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的状态会一直保留吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在本页面中，点赞数与收藏状态会即时变化并保留到关闭或刷新页面为止。登录状态下，收藏内容可跨设备同步至个人片单，方便在手机上挑片、在电视上接着看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何反馈片源信息错误或字幕问题？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在对应作品的详情页点击反馈入口，说明具体问题（例如集数错标、音轨缺失或字幕时间轴偏差）。我们通常在收到反馈后的一个工作日内复核并更新标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些观看设备？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面针对手机、平板与桌面端分别做了适配，播放器支持横屏全屏观看；在智能电视或投影设备上可通过浏览器访问本站，建议在家庭网络环境下选择较高清晰度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="站点页脚">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>爱丫爱丫影视</h3>
+        <p>爱丫爱丫影视官网聚焦高清电影、热播剧集与纪录片的在线观看体验，提供每日更新的片单、清晰的分类标签与稳定的播放服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#picks">今日热播推荐</a></li>
+          <li><a href="#series">剧集片单</a></li>
+          <li><a href="#quality">播放体验</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#picks">悬疑推理</a></li>
+          <li><a href="#picks">都市情感</a></li>
+          <li><a href="#picks">古装悬案</a></li>
+          <li><a href="#picks">自然纪录片</a></li>
+          <li><a href="#series">短剧合集</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱丫爱丫影视官网 · 在线影视观看与片单推荐</span>
+      <span>内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 类型筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#picksChips .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#picksGrid .card'));
+  var picksNote = document.getElementById('picksNote');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    picksNote.textContent = '当前筛选：' + (cat === 'all' ? '全部推荐' : cat) + '，共 ' + shown + ' 部作品。';
+    var old = document.querySelector('#picksGrid .no-result');
+    if(old) old.remove();
+    if(shown === 0){
+      var d = document.createElement('div');
+      d.className = 'no-result';
+      d.textContent = '暂未找到符合条件的内容，试试其他类型或使用搜索框查询。';
+      document.getElementById('picksGrid').appendChild(d);
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-cat'));
+    });
+  });
+  applyFilter('all');
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var allCards = Array.prototype.slice.call(document.querySelectorAll('#picksGrid .card, #newsGrid .news-item'));
+  function runSearch(){
+    var kw = searchInput.value.trim();
+    if(!kw){
+      cards.forEach(function(c){ c.style.display = ''; });
+      document.querySelectorAll('#newsGrid .news-item').forEach(function(n){ n.style.display = ''; });
+      var old = document.querySelector('#picksGrid .no-result');
+      if(old) old.remove();
+      showToast('请输入片名或类型关键词');
+      return;
+    }
+    var hits = 0;
+    allCards.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var match = text.indexOf(kw.toLowerCase()) > -1;
+      el.style.display = match ? '' : 'none';
+      if(match) hits++;
+    });
+    var old = document.querySelector('#picksGrid .no-result');
+    if(old) old.remove();
+    if(hits === 0){
+      var d = document.createElement('div');
+      d.className = 'no-result';
+      d.textContent = '没有找到与“' + kw + '”匹配的内容，换个关键词试试，例如“悬疑”“长安”“纪录片”。';
+      document.getElementById('picksGrid').appendChild(d);
+    }
+    showToast(hits > 0 ? '找到 ' + hits + ' 条相关内容' : '未找到匹配内容');
+    var target = hits > 0 ? document.getElementById('picks') : document.getElementById('picks');
+    target.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 点赞与收藏 */
+  function bindLike(btn){
+    if(btn.dataset.bound) return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.innerHTML = '♡ <span class="like-num">' + (n - 1) + '</span>';
+      }else{
+        btn.setAttribute('data-liked','true');
+        btn.innerHTML = '♥ <span class="like-num">' + (n + 1) + '</span>';
+        showToast('已点赞，感谢你的推荐反馈');
+      }
+      if(btn.querySelector('.like-num')) btn.querySelector('.like-num').textContent = liked ? (n-1) : (n+1);
+    });
+  }
+  function bindFav(btn){
+    if(btn.dataset.bound) return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', function(){
+      var fav = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', fav ? 'false' : 'true');
+      btn.textContent = fav ? '收藏' : '已收藏 ✓';
+      showToast(fav ? '已取消收藏' : '已加入片单收藏');
+    });
+  }
+  document.querySelectorAll('.like-btn').forEach(bindLike);
+  document.querySelectorAll('.fav-btn').forEach(bindFav);
+
+  /* 复制标题 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var title = item ? item.querySelector('h3').textContent.trim() : '';
+      var text = '爱丫爱丫影视 · ' + title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          btn.classList.add('copied');
+          btn.textContent = '已复制 ✓';
+          showToast('标题已复制到剪贴板');
+          setTimeout(function(){ btn.classList.remove('copied'); btn.textContent = '复制标题'; }, 1800);
+        }).catch(function(){ showToast('复制失败，请手动选择文本'); });
+      }else{
+        btn.textContent = '请手动复制';
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 复制本页链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可分享给朋友');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅按钮 */
+  var subscribeBtn = document.getElementById('subscribeBtn');
+  subscribeBtn.addEventListener('click', function(){
+    showToast('已记录订阅意向，片单更新将优先提醒');
+    subscribeBtn.textContent = '已订阅 ✓';
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.aiyaaiya-tv.com/#website",
+      "url": "https://www.aiyaaiya-tv.com/",
+      "name": "爱丫爱丫影视官网",
+      "description": "爱丫爱丫影视官网提供高清电影、热播剧集与综艺纪录片的在线播放与片单推荐。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.aiyaaiya-tv.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.aiyaaiya-tv.com/#organization",
+      "name": "爱丫爱丫影视",
+      "url": "https://www.aiyaaiya-tv.com/",
+      "description": "专注在线影视观看体验的品牌与内容团队，提供热播剧集、电影与纪录片片单。",
+      "foundingDate": "2021-06-01",
+      "sameAs": [
+        "https://www.aiyaaiya-tv.com/about"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.aiyaaiya-tv.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "爱丫爱丫影视官网的片单多久更新一次？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "首页热播推荐与剧集片单每日固定时段更新，新上架作品会上线至对应类型标签，修复版与幕后特辑跟随正片同步更新。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "播放不流畅时应该怎么调整？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可切换清晰度档位或开启自动适配网络，移动网络下建议关闭后台下载类应用，播放器会记住同一设备上次选择的档位。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些观看设备？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面针对手机、平板与桌面端分别做了适配，播放器支持横屏全屏，智能电视或投影设备可通过浏览器访问本站。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
